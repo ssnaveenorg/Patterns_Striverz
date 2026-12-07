@@ -117,5 +117,19 @@ namespace Coding_Practice
                 Console.WriteLine(x.Key + "= " + x.Value);
             }
         }
+
+        //6. Reverse Words in a Sentence
+        public static void ReverseWordsInSentence(string input = "")
+        {
+            string[] words = input.Split(" ");
+            for (int i = words.Length - 1; i >= 0; i--)
+            {
+                Console.Write(words[i]);
+                if (i != 0)
+                {
+                    Console.Write(" ");
+                }
+            }
+        }
     }
 }
