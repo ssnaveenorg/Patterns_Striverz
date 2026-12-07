@@ -131,5 +131,26 @@ namespace Coding_Practice
                 }
             }
         }
+
+        //7. Find Largest and Smallest Number
+        public static void LargestAndSmallestNumber()
+        {
+            int[] numbers = [5, 2, 9, 4, 7];
+            int small = numbers[0];
+            int large = numbers[0];
+            for (int i = 1; i < numbers.Length; i++)
+            {
+                if (small > numbers[i])
+                {
+                    small = numbers[i];
+                }
+                if (large < numbers[i])
+                {
+                    large = numbers[i];
+                }
+            }
+            Console.WriteLine("Largest: " + large);
+            Console.WriteLine("Smallest: " + small);
+        }
     }
 }
