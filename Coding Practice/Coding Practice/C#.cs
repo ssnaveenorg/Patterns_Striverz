@@ -28,5 +28,47 @@ namespace Coding_Practice
             Console.Write(stringBuilder);
         }
 
+        //2) Check Palindrome
+        public static void CheckPalindrome(string input = "")
+        {
+            bool isPalindrome = true;
+            int left = 0;
+            int right = input.Length - 1;
+
+            while (left < right)
+            {
+                if (input[left] != input[right])
+                {
+                    isPalindrome = false;
+                }
+                left++;
+                right--;
+            }
+            Console.WriteLine($"Input {input} is {(isPalindrome ? "Palindrome" : "Not Palindrome")}");
+        }
+
+        //3. Find Duplicate Characters
+        public static void DuplicateCharacters(string input = "")
+        {
+            Dictionary<char, int> keyValuePairs = new Dictionary<char, int>();
+            foreach (char ch in input)
+            {
+                if (keyValuePairs.ContainsKey(ch))
+                {
+                    keyValuePairs[ch]++;
+                }
+                else
+                {
+                    keyValuePairs[ch] = 1;
+                }
+            }
+            foreach (var val in keyValuePairs)
+            {
+                if (val.Value > 1)
+                {
+                    Console.WriteLine(val.Key.ToString());
+                }
+            }
+        }
     }
 }
