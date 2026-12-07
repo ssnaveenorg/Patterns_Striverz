@@ -96,5 +96,26 @@ namespace Coding_Practice
                 }
             }
         }
+
+        //5. Count Each Character
+        public static void CountEachCharacter(string input = "")
+        {
+            Dictionary<char, int> keyValuePairs = new Dictionary<char, int>();
+            foreach (char ch in input)
+            {
+                if (keyValuePairs.ContainsKey(ch))
+                {
+                    keyValuePairs[ch]++;
+                }
+                else
+                {
+                    keyValuePairs[ch] = 1;
+                }
+            }
+            foreach (var x in keyValuePairs)
+            {
+                Console.WriteLine(x.Key + "= " + x.Value);
+            }
+        }
     }
 }
