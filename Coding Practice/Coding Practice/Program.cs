@@ -7,4 +7,5 @@ string input = "i am naveen";
 //C_.NonRepeatingCharacter(input);
 //C_.CountEachCharacter(input);
 //C_.ReverseWordsInSentence(input);
-C_.LargestAndSmallestNumber();
+//C_.LargestAndSmallestNumber();
+C_.SecondLargestNumber();

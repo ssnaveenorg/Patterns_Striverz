@@ -152,5 +152,29 @@ namespace Coding_Practice
             Console.WriteLine("Largest: " + large);
             Console.WriteLine("Smallest: " + small);
         }
+
+        //7. Find Second Largest Number
+        public static void SecondLargestNumber()
+        {
+            int[] input = [1, 3, 2, 5, 7, 10, 9];
+            int large = int.MinValue;
+            int secondLargest = int.MinValue;
+
+            for (int i = 0; i < input.Length; i++)
+            {
+                int number = input[i];
+                if (number > large)
+                {
+                    secondLargest = large;
+                    large = number;
+                }
+                else if (number > secondLargest && number != large)
+                {
+                    secondLargest = number;
+                }
+            }
+            Console.WriteLine("Large: " + large);
+            Console.WriteLine("secondLargest: " + secondLargest);
+        }
     }
 }
