@@ -40,6 +40,7 @@ namespace Coding_Practice
                 if (input[left] != input[right])
                 {
                     isPalindrome = false;
+                    break;
                 }
                 left++;
                 right--;
@@ -67,6 +68,31 @@ namespace Coding_Practice
                 if (val.Value > 1)
                 {
                     Console.WriteLine(val.Key.ToString());
+                }
+            }
+        }
+
+        //4. First Non-Repeating Character
+        public static void NonRepeatingCharacter(string input = "")
+        {
+            Dictionary<char, int> keyValuePairs = new Dictionary<char, int>();
+            foreach (char ch in input.ToLower())
+            {
+                if (keyValuePairs.ContainsKey(ch))
+                {
+                    keyValuePairs[ch]++;
+                }
+                else
+                {
+                    keyValuePairs[ch] = 1;
+                }
+            }
+            foreach (var x in input.ToLower())
+            {
+                if (keyValuePairs[x] == 1)
+                {
+                    Console.WriteLine(x);
+                    break;
                 }
             }
         }
