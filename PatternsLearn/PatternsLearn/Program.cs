@@ -3,4 +3,4 @@
 Console.WriteLine("Enter a positive integer:");
 int n1 = Convert.ToInt32(Console.ReadLine());
 
-Pattern.PrintPattern2(n1);
+Pattern.PrintPattern15(n1);
