@@ -5,7 +5,7 @@ using System.Text;
 
 namespace Coding_Practice
 {
-    public class C_
+    public class CodingPractice
     {
         //1) Reverse a string
         public static void ReverseString(string input = "")
@@ -153,7 +153,7 @@ namespace Coding_Practice
             Console.WriteLine("Smallest: " + small);
         }
 
-        //7. Find Second Largest Number
+        //8. Find Second Largest Number
         public static void SecondLargestNumber()
         {
             int[] input = [1, 3, 2, 5, 7, 10, 9];
@@ -175,6 +175,24 @@ namespace Coding_Practice
             }
             Console.WriteLine("Large: " + large);
             Console.WriteLine("secondLargest: " + secondLargest);
+        }
+
+        //9. Remove Duplicate Elements 
+        public static void RemoveDupliateNumbers()
+        {
+            int[] input = { 1, 2, 3, 2, 4, 1, 5 };
+            List<int> unique = new List<int>();
+            foreach (int x in input)
+            {
+                if (!unique.Contains(x))
+                {
+                    unique.Add(x);
+                }
+            }
+            foreach (int number in unique)
+            {
+                Console.Write(number);
+            }
         }
     }
 }
