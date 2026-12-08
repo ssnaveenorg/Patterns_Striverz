@@ -9,4 +9,5 @@ string input = "i am naveen";
 //CodingPractice.ReverseWordsInSentence(input);
 //CodingPractice.LargestAndSmallestNumber();
 //CodingPractice.SecondLargestNumber();
-CodingPractice.RemoveDupliateNumbers();
+//CodingPractice.RemoveDupliateNumbers();
+CodingPractice.MissingAlphabet();

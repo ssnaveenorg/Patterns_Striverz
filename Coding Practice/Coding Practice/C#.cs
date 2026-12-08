@@ -1,6 +1,7 @@
 ﻿using Microsoft.Extensions.Primitives;
 using System;
 using System.Collections.Generic;
+using System.Reflection;
 using System.Text;
 
 namespace Coding_Practice
@@ -181,6 +182,11 @@ namespace Coding_Practice
         public static void RemoveDupliateNumbers()
         {
             int[] input = { 1, 2, 3, 2, 4, 1, 5 };
+
+            var uniqueLINQ = input
+                .GroupBy(x => x)
+                .Select(g => g.Key);
+
             List<int> unique = new List<int>();
             foreach (int x in input)
             {
@@ -193,6 +199,39 @@ namespace Coding_Practice
             {
                 Console.Write(number);
             }
+        }
+
+        //10. Find Missing Number
+        public static void FindMissingNumber()
+        {
+            int[] numbers = { 1, 2, 3, 5, 6 };
+            int n = numbers.Length + 1;
+            int expected = n * (n + 1) / 2;
+            int actualsum = 0;
+            foreach (int number in numbers)
+            {
+                actualsum += number;
+            }
+            int missingNumber = expected - actualsum;
+            Console.Write(missingNumber);
+        }
+
+        //10.1 Missing Alphabet
+        public static void MissingAlphabet()
+        {
+            string input = "ABCDEFGHIJKLMNOPRSTUVWXYZ";
+            int expectedSum = 0;
+            int actualSum = 0;
+            for (char ch = 'A'; ch <= 'Z'; ch++)
+            {
+                expectedSum += ch;
+            }
+            foreach (char ch in input)
+            {
+                actualSum += ch;
+            }
+            char missingCharacter = (char)(expectedSum - actualSum);
+            Console.WriteLine("Missing Alphabet = " + missingCharacter);
         }
     }
 }
