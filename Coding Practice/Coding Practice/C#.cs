@@ -256,5 +256,85 @@ namespace Coding_Practice
                 Console.Write(number + " ");
             }
         }
+
+        //12. Check Anagram
+        //Check whether two strings contain the same characters with the same frequencies.
+        public static void Anagram()
+        {
+            //First we check whether the character count matches
+            //Then we store the first word in dict with frequency count of words
+            //Then we check against second word if the char is present in first word
+            //Also the char count should match
+            string first = "listen";
+            string second = "silent";
+
+            Dictionary<char, int> frequency = new Dictionary<char, int>();
+            if (first.Length != second.Length)
+            {
+                Console.WriteLine("Not Anagram");
+                return;
+            }
+            foreach (char ch in first)
+            {
+                if (!frequency.ContainsKey(ch))
+                {
+                    frequency[ch]++;
+                }
+                else
+                {
+                    frequency[ch] = 1;
+                }
+            }
+            foreach (char ch in second)
+            {
+                if (!frequency.ContainsKey(ch))
+                {
+                    Console.WriteLine("Not Anagram");
+                    return;
+                }
+                frequency[ch]--;
+
+                if (frequency[ch] < 0)
+                {
+                    Console.WriteLine("Not Anagram");
+                    return;
+                }
+            }
+            Console.WriteLine("Anagram");
+        }
+
+        //14. Fibonacci Series
+        public static void Fibonacci()
+        {
+            int n = 10;
+            int first = 0;
+            int second = 1;
+            for (int i = 0; i < n; i++)
+            {
+                int next = first + second;
+                first = second;
+                second = next;
+                Console.WriteLine(next);
+            }
+        }
+
+        //15. Check Prime Number
+        public static void PrimeNumber()
+        {
+            int number = 7;
+            bool isPrime = true;
+            if (number < 2)
+            {
+                isPrime = false;
+            }
+            for (int i = 2; i < number; i++)
+            {
+                if (number % 2 == 0)
+                {
+                    isPrime = false;
+                }
+            }
+            Console.Write(isPrime);
+        }
     }
 }
