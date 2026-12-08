@@ -10,4 +10,5 @@ string input = "i am naveen";
 //CodingPractice.LargestAndSmallestNumber();
 //CodingPractice.SecondLargestNumber();
 //CodingPractice.RemoveDupliateNumbers();
-CodingPractice.MissingAlphabet();
+//CodingPractice.MissingAlphabet();
+CodingPractice.FindDuplicateNumbers();

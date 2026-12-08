@@ -233,5 +233,28 @@ namespace Coding_Practice
             char missingCharacter = (char)(expectedSum - actualSum);
             Console.WriteLine("Missing Alphabet = " + missingCharacter);
         }
+
+        //11. Find Duplicate Numbers
+        public static void FindDuplicateNumbers()
+        {
+            int[] input = { 1, 2, 3, 2, 4, 1, 5 };
+            List<int> unique = new List<int>();
+            List<int> notunique = new List<int>();
+            foreach (int x in input)
+            {
+                if (!unique.Contains(x))
+                {
+                    unique.Add(x);
+                }
+                else if (unique.Contains(x) && !notunique.Contains(x))
+                {
+                    notunique.Add(x);
+                }
+            }
+            foreach (int number in notunique)
+            {
+                Console.Write(number + " ");
+            }
+        }
     }
 }
