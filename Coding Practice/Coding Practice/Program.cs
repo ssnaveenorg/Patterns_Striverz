@@ -13,4 +13,5 @@ string input = "i am naveen";
 //CodingPractice.MissingAlphabet();
 //CodingPractice.FindDuplicateNumbers();
 //CodingPractice.Fibonacci();
-CodingPractice.PrimeNumber();
+//CodingPractice.PrimeNumber();
+CodingPractice.RemoveElementinArray();

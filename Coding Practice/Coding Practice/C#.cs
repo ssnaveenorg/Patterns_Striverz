@@ -336,5 +336,106 @@ namespace Coding_Practice
             }
             Console.Write(isPrime);
         }
+
+        //Sort an array without Array.Sort()
+        public static void arraySort()
+        {
+            int[] arr = { 50, 20, 40, 10, 30 };
+            for (int i = 0; i < arr.Length - 1; i++)
+            {
+                int minIndex = i;
+                for (int j = i + 1; j < arr.Length; j++)
+                {
+                    if (arr[j] < arr[minIndex])
+                    {
+                        minIndex = j;
+                    }
+                }
+                int temp = arr[i];
+                arr[i] = arr[minIndex];
+                arr[minIndex] = temp;
+            }
+
+            Console.WriteLine(string.Join(", ", arr));
+        }
+
+        public static void SearchElementInArray()
+        {
+            int[] arr = { 50, 20, 40, 10, 30 };
+            int target = 40;
+            int index = -1;
+            for (int i = 0; i < arr.Length; i++)
+            {
+                if (arr[i] == target)
+                {
+                    index = i;
+                    break;
+                }
+            }
+            Console.WriteLine("Index: " + index);
+        }
+
+        public static void MoveZerosToEnd()
+        {
+            int[] arr = { 0, 10, 0, 20, 30, 0, 40 };
+            int index = 0;
+
+            for (int i = 0; i < arr.Length; i++)
+            {
+                if (arr[i] != 0)
+                {
+                    arr[index] = arr[i];
+                    index++;
+                }
+            }
+
+            while (index < arr.Length)
+            {
+                arr[index] = 0;
+                index++;
+            }
+
+            Console.WriteLine(string.Join(", ", arr));
+        }
+
+        public static void AddElementinArray()
+        {
+            int[] arr = { 10, 20, 30, 40 };
+
+            int position = 2;
+            int value = 25;
+
+            int[] result = new int[arr.Length + 1];
+
+            for (int i = 0; i < position; i++)
+            {
+                result[i] = arr[i];
+            }
+
+            result[position] = value;
+
+            for (int i = position; i < arr.Length; i++)
+            {
+                result[i + 1] = arr[i];
+            }
+
+            Console.WriteLine(string.Join(", ", result));
+        }
+
+        public static void RemoveElementinArray()
+        {
+            int[] arr = { 10, 20, 30, 40, 50 };
+            int position = 3;
+            int[] result = new int[arr.Length - 1];
+            for (int i = 0; i < position; i++)
+            {
+                result[i] = arr[i];
+            }
+            for (int j = position + 1; j < arr.Length; j++)
+            {
+                result[j - 1] = arr[j];
+            }
+            Console.WriteLine(string.Join(",", result));
+        }
     }
 }
